@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/
+*.edf
+*.fif
+*.h5
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Large experiment outputs
+results/checkpoints/
+results/raw/
+
+# Environment and secrets
+.env
+.env.*
+secrets.json
+
+# Operating system
+Thumbs.db
+.DS_Store
+
+
+*.md
