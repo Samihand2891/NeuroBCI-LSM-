@@ -1,0 +1,122 @@
+[
+  {
+    "figure": "docs/figures/raw_eeg_classes.png",
+    "notebook": "notebooks/1_Dataset_exploration.ipynb",
+    "cell_index_zero_based": 10,
+    "png_index_in_cell": 0,
+    "execution_count": 17,
+    "notebook_sha256": "2b24bc8af73e03bf23f324ff4355270eae485594055e2d4faea0a26ba4ecacf3",
+    "figure_sha256": "8bae5668802ea24d55c536062c637d714fe15f06365a119ce9aa8f7209dbd554",
+    "origin": "saved notebook output; notebook was not re-executed"
+  },
+  {
+    "figure": "docs/figures/class_power_spectra.png",
+    "notebook": "notebooks/2_Signal_Analysis.ipynb",
+    "cell_index_zero_based": 4,
+    "png_index_in_cell": 0,
+    "execution_count": 4,
+    "notebook_sha256": "13d62e44a04afa5f04a9694a277eb81ac20613a6f6470143e67cf7b6c1dde83c",
+    "figure_sha256": "51f61dd989b536a1793109ca923e3bad6b02e00fd5c58293f1b1d10a99feba07",
+    "origin": "saved notebook output; notebook was not re-executed"
+  },
+  {
+    "figure": "docs/figures/preprocessing_comparison.png",
+    "notebook": "notebooks/3_Preprocessing.ipynb",
+    "cell_index_zero_based": 5,
+    "png_index_in_cell": 0,
+    "execution_count": 14,
+    "notebook_sha256": "86b5d4a71b2e37b5fbed615711365197e7ea3d84169ef460e35245c858a4e81c",
+    "figure_sha256": "0308fac9cb14e09d874c7356d2a84a7614ab624b3f211915cb23e68bf2406899",
+    "origin": "saved notebook output; notebook was not re-executed"
+  },
+  {
+    "figure": "docs/figures/csp_lda_confusion.png",
+    "notebook": "notebooks/4_Baseline_.ipynb",
+    "cell_index_zero_based": 9,
+    "png_index_in_cell": 0,
+    "execution_count": 24,
+    "notebook_sha256": "438916655f77e875b16340128f1c589c096a97bdb8703de6dd3e5e7447f51721",
+    "figure_sha256": "2a3da65eb8c54e3cd59aea4f509547a35479b49fdac2383317377c35101a4d65",
+    "origin": "saved notebook output; notebook was not re-executed"
+  },
+  {
+    "figure": "docs/figures/delta_encoding.png",
+    "notebook": "notebooks/5_spike_encoding.ipynb",
+    "cell_index_zero_based": 6,
+    "png_index_in_cell": 0,
+    "execution_count": 13,
+    "notebook_sha256": "8d147c0b34985d6b87b4e147d17ef0a9723ddbcb6e48e95d227f6797133a9c80",
+    "figure_sha256": "e08e6766757293a6ca53af538ec48fc783b1e5d0634947d0256bc0d9da126246",
+    "origin": "saved notebook output; notebook was not re-executed"
+  },
+  {
+    "figure": "docs/figures/lif_neuron.png",
+    "notebook": "notebooks/Neuron_model.ipynb",
+    "cell_index_zero_based": 5,
+    "png_index_in_cell": 0,
+    "execution_count": 16,
+    "notebook_sha256": "78432bd5cb1a88a250fabe88ed9956084934448e5f968a0afeba5d8727330a37",
+    "figure_sha256": "827efeee618855a9a576cc9cfe7ac88929a012e9d10bc85a80b472d0517cfe93",
+    "origin": "saved notebook output; notebook was not re-executed"
+  },
+  {
+    "figure": "docs/figures/eeg_reservoir_response.png",
+    "notebook": "notebooks/6_SNN_Reservoir.ipynb",
+    "cell_index_zero_based": 13,
+    "png_index_in_cell": 0,
+    "execution_count": 11,
+    "notebook_sha256": "15c42037eeb12bbc992807bf2c233b817ddeec8e64d29bdf5d81a5c309cf1128",
+    "figure_sha256": "a6166be4ae21b2d087b52a21417853f5426f88a4ff10770cb3aed30728de87e2",
+    "origin": "saved notebook output; notebook was not re-executed"
+  },
+  {
+    "figure": "docs/figures/reservoir_activity.png",
+    "notebook": "notebooks/6_SNN_Reservoir.ipynb",
+    "cell_index_zero_based": 15,
+    "png_index_in_cell": 0,
+    "execution_count": 12,
+    "notebook_sha256": "15c42037eeb12bbc992807bf2c233b817ddeec8e64d29bdf5d81a5c309cf1128",
+    "figure_sha256": "01da384a705e4dc323a71853b7ca41a697887d6eb5faf4dd0aed3ae13eb780e4",
+    "origin": "saved notebook output; notebook was not re-executed"
+  },
+  {
+    "figure": "docs/figures/reservoir_timing_zoom.png",
+    "notebook": "notebooks/6_SNN_Reservoir.ipynb",
+    "cell_index_zero_based": 15,
+    "png_index_in_cell": 1,
+    "execution_count": 12,
+    "notebook_sha256": "15c42037eeb12bbc992807bf2c233b817ddeec8e64d29bdf5d81a5c309cf1128",
+    "figure_sha256": "c82dd43d773f71caa158500f911d09a7eb030b783427e542b25db88644a3c898",
+    "origin": "saved notebook output; notebook was not re-executed"
+  },
+  {
+    "figure": "docs/figures/r08_readout_comparison.png",
+    "notebook": "notebooks/8_Readout.ipynb",
+    "cell_index_zero_based": 6,
+    "png_index_in_cell": 0,
+    "execution_count": null,
+    "notebook_sha256": "9a3c69b9ae88e7a7c75d088e19fe9e9bd7cbdbdb3f951e51730a0901add758b8",
+    "figure_sha256": "c7e177d84de7cc3a764d422150f58faf113687fd82b209877553bfc3202fca31",
+    "origin": "saved notebook output; notebook was not re-executed"
+  },
+  {
+    "figure": "docs/figures/r08_subject_confusion.png",
+    "notebook": "notebooks/8_Readout.ipynb",
+    "cell_index_zero_based": 7,
+    "png_index_in_cell": 0,
+    "execution_count": null,
+    "notebook_sha256": "9a3c69b9ae88e7a7c75d088e19fe9e9bd7cbdbdb3f951e51730a0901add758b8",
+    "figure_sha256": "20e086a2e48048d1c6ebf37c046e0c9fd4212808985503db61a37a8750b6945e",
+    "origin": "saved notebook output; notebook was not re-executed"
+  },
+  {
+    "figure": "docs/figures/r12_confusion.png",
+    "notebook": "notebooks/9_Evaluation.ipynb",
+    "cell_index_zero_based": 8,
+    "png_index_in_cell": 0,
+    "execution_count": 10,
+    "notebook_sha256": "1e08e5c4b1802b51553e0eaeeb55692680960d64e7972264f94aeb7661c3ac08",
+    "figure_sha256": "1df43d5cc62d7854358e1e1fbff2a711aa6ab27e28ddd8df46d2fb1bf683417b",
+    "origin": "saved notebook output; notebook was not re-executed"
+  }
+]

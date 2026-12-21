@@ -33,3 +33,7 @@ Thumbs.db
 
 
 *.md
+!README.md
+!ChangeLog.md
+!Decisions.md
+!Flow.md

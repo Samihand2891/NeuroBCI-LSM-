@@ -6,5 +6,5 @@ mne
 scikit-learn
 PyYAML
 Brian2
-Pytorch
+torch
 
